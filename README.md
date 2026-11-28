@@ -135,6 +135,15 @@ FastAPI video agent for media processing, transcription, metadata generation and
 
 ---
 
+## 📄 Publications
+
+**GenomeGuard: A Synergistic Approach to Cancer Prediction Via Advanced DNA Analysis and Comparative Algorithms**<br>
+**N. Dinakar Nayak**, C. S. S. Krishna Kaushik, Patrick Rozario, M. R. Arun, Joshuva Arockia Dhanraj<br>
+*Artificial Intelligence in Healthcare — ICAIH 2025, Proceedings Part I*, Communications in Computer and Information Science (CCIS), vol. 2991, pp. 251–263. Springer Nature, 2026.<br>
+[Read on SpringerLink](https://link.springer.com/chapter/10.1007/978-3-032-43784-6_18) · DOI: [10.1007/978-3-032-43784-6_18](https://doi.org/10.1007/978-3-032-43784-6_18)
+
+---
+
 ## 💼 Experience
 
 | Role | Organisation | Period |
