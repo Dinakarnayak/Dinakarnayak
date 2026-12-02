@@ -50,7 +50,7 @@ Building practical intelligent systems across **AI agents, Generative AI, NLP, L
 </td>
 <td width="42%" align="center">
 
-<img src="https://raw.githubusercontent.com/Dinakarnayak/Portfolio/main/assets/uni.jpeg" width="300" alt="Dinakar at the University of Leicester">
+<img src="https://raw.githubusercontent.com/Dinakarnayak/Portfolio/main/assets/dinakar-nayak-narasimha-murthy.jpeg" width="300" alt="Dinakar at the University of Leicester">
 
 </td>
 </tr>
