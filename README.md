@@ -42,7 +42,7 @@ I build practical AI and software systems — **AI agents, generative AI, NLP an
 </td>
 <td width="38%" align="center" valign="middle">
 
-<img src="https://raw.githubusercontent.com/Dinakarnayak/Portfolio/main/assets/uni.jpeg" width="260" alt="Dinakar at the University of Leicester">
+<img src="https://raw.githubusercontent.com/Dinakarnayak/Portfolio/main/assets/dinakar-nayak-narasimha-murthy.jpeg" width="260" alt="Dinakar at the University of Leicester">
 
 <sub>University of Leicester, UK</sub>
 
